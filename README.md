@@ -10,7 +10,7 @@ Motivated cybersecurity student with a strong foundation in hands-on learning an
 
 | Case # | Description | Status | Link |
 |--------|-------------|--------|------|
-| 001 | A full digital forensics examination of the NIST CFReDS Data Leakage Case. An employee is suspected of leaking confidential company data to an outside party. I examined his workstation and removable media to find out what was taken, how it left, when, and whether he tried to cover his tracks. | 🔄In Progress | [GitHub](https://github.com/joseph-guidici/dfir-case-001-data-leakage) |
+| 001 | A full digital forensics examination of Precious.E01, a *Lord of the Rings*-themed disk image from my university Digital Forensics coursework. I verified the image, attributed files to user accounts by SID, found renamed and deleted files, carved unallocated space, recovered passwords (including from the registry), and reviewed email and documents relevant to the case. | 🔄In Progress | [GitHub](https://github.com/joseph-guidici/dgfr-case-001-precious) |
 
 ### Pentest Lab Series
 
